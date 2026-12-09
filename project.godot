@@ -1,0 +1,17 @@
+; Módulo gratuito "Ajustes + rebinding + localización es/en" (IDEA_04). Probado solo en headless.
+config_version=5
+
+[application]
+
+config/name="Settings Kit Free"
+run/main_scene="res://scenes/example.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+
+Settings="*res://scripts/settings_manager.gd"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

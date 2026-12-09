@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/example.gd" id="1"]
+
+[node name="Example" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Player" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 300.0
+offset_right = 348.0
+offset_bottom = 348.0
+color = Color(0.2, 0.7, 1, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 400.0
+offset_bottom = 38.0
+
+[node name="Hint" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 40.0
+offset_right = 700.0
+offset_bottom = 66.0
+
+[node name="OpenSettings" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 76.0
+offset_right = 140.0
+offset_bottom = 108.0
