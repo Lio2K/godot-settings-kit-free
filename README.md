@@ -1,3 +1,12 @@
+<p align="center"><img src="assets/banner.png" alt="Settings Kit Free: menú de ajustes para Godot 4, settings menu for Godot 4" width="820"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Godot-4.3%2B-b79bff?labelColor=0c0c0e" alt="Godot 4.3+">
+<img src="https://img.shields.io/badge/license-MIT-b79bff?labelColor=0c0c0e" alt="MIT license">
+<img src="https://img.shields.io/badge/headless%20checks-48%2F48-b79bff?labelColor=0c0c0e" alt="48 of 48 headless checks">
+<img src="https://img.shields.io/badge/idiomas-es%20·%20en-b79bff?labelColor=0c0c0e" alt="Spanish and English">
+</p>
+
 # Settings Kit Free · Godot 4 (GDScript)
 
 **Godot 4.3 estable · GDScript · MIT (uso comercial permitido) / Godot 4.3 stable · GDScript · MIT (commercial use allowed)**
