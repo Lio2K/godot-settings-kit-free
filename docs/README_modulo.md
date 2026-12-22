@@ -1,7 +1,7 @@
 # Settings Kit Free: ajustes + rebinding + localización es/en · Godot 4 (GDScript)
 
-**Licencia / License: MIT. Uso comercial permitido / Commercial use allowed.** Ver / see [LICENSE](LICENSE).
-**Estado: ⚠️ SIN PROBAR con ventana (solo headless 48/48)** (escrito para Godot **4.3 estable**, GDScript, renderer Compatibility; no se ha ejecutado nunca). Ver aviso en README raíz. / Remove this notice only after running it.
+**Licencia / License: MIT. Uso comercial permitido / Commercial use allowed.** Ver / see [LICENSE](../LICENSE).
+**Estado: SIN PROBAR con ventana (solo headless, 47 de 47 comprobaciones en Godot 4.7.2)** (escrito para Godot **4.3 estable**, GDScript, renderer Compatibility). Ver aviso en [README raíz](../README.md). / Remove this notice only after running it with a window.
 
 ---
 
@@ -14,7 +14,7 @@ Módulo gratuito para tus juegos en Godot 4:
 - **Escena de ejemplo:** `scenes/example.tscn` (mueve un cuadrado y abre Ajustes).
 
 ### Uso
-1. Abre la carpeta con Godot 4.3 o superior (**solo probado: nada todavía**).
+1. Abre la carpeta con Godot 4.3 o superior (probado sin ventana en 4.7.2; falta probarlo con ventana).
 2. Ejecuta el proyecto (F5). El autoload `Settings` se registra solo.
 3. En tu juego: copia `scripts/` y añade `scripts/settings_manager.gd` como autoload llamado `Settings`. Después deja que el editor reimporte (o reábrelo) para que registre `KitTranslations`.
 4. Tus acciones: añádelas en `Settings.DEFAULT_KEYS` y sus textos `ACTION_<nombre>` en `translations.gd`.
@@ -23,8 +23,8 @@ Módulo gratuito para tus juegos en Godot 4:
 ### Límites (honestos)
 Solo teclado (no mando) · sin combinaciones de teclas · sin accesibilidad avanzada · sin garantía de compatibilidad con versiones futuras de Godot. Existen alternativas gratuitas más completas, p. ej. Maaack/Godot-Game-Template (MIT).
 
-### ¿Quieres el kit completo?
-Estamos midiendo interés en una versión ampliada. Ver la lista de espera en el repositorio. No se vende nada todavía.
+### ¿Te falta algo?
+No existe una versión ampliada ni se vende nada. Abre un *issue* y cuéntalo.
 
 ---
 
@@ -37,7 +37,7 @@ Free module for your Godot 4 games:
 - **Example scene:** `scenes/example.tscn` (moves a square and opens Settings).
 
 ### Usage
-1. Open the folder with Godot 4.3 or newer (**tested on: nothing yet**).
+1. Open the folder with Godot 4.3 or newer (headless-tested on 4.7.2; not tested with a window yet).
 2. Run the project (F5). The `Settings` autoload registers itself.
 3. In your game: copy `scripts/` and add `scripts/settings_manager.gd` as an autoload named `Settings`. Then let the editor reimport (or reopen it) so it registers `KitTranslations`.
 4. Your own actions: add them to `Settings.DEFAULT_KEYS` and their `ACTION_<name>` strings to `translations.gd`.
@@ -46,7 +46,7 @@ Free module for your Godot 4 games:
 ### Limits (honest)
 Keyboard only (no gamepad) · no key chords · no advanced accessibility · no promise of compatibility with future Godot versions. More complete free alternatives exist, e.g. Maaack/Godot-Game-Template (MIT).
 
-### Want the full kit?
-We are measuring interest in an extended version. See the waiting list in the repository. Nothing is sold yet.
+### Missing something?
+There is no extended version and nothing is for sale. Open an issue and tell us.
 
-Licencias de terceros / Third-party licenses: [PROCEDENCIA.md](PROCEDENCIA.md).
+Licencias de terceros / Third-party licenses: [PROCEDENCIA.md](../PROCEDENCIA.md).

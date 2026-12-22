@@ -6,6 +6,7 @@ Revisado / reviewed: 9/12/2026. Convención: [H] verificado en el propio proyect
 |---|---|---|---|
 | `scripts/*.gd`, `scenes/example.tscn`, `project.godot` | Escrito para este módulo (con asistencia de IA; el dueño debe revisarlo antes de publicar). Sin código copiado de terceros [H: no hay otros ficheros de código en el árbol] | MIT (ver LICENSE) | Sí |
 | README, TEXTOS | Propios | MIT | Sí |
+| `assets/header*.webp` (solo para el README) | Lámina propia, escrita con la letra Archivo (SIL OFL 1.1) y Cascadia Mono (SIL OFL 1.1); las fuentes no van en el repositorio | MIT | Sí |
 | Fuentes tipográficas | Ninguna: se usa la fuente por defecto del motor | n/a | No |
 | Iconos, imágenes, audio | Ninguno: el "jugador" es un `ColorRect` | n/a | No |
 | Motor Godot 4 | https://godotengine.org | MIT (Godot Engine); **no se incluye** en el repositorio | No |
