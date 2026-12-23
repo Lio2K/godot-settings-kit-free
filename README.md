@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-# Settings Kit Free · Godot 4 (GDScript)
+# Settings Kit Free
 
 Godot 4.3+ · GDScript · español / English · MIT
 
