@@ -1,15 +1,15 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.webp">
-  <img src="assets/header.webp" width="100%" alt="Settings Kit Free. Menú de ajustes para Godot 4. Al lado, sus ajustes con los valores de fábrica: volumen general, 100 %; pantalla completa, no; idioma, español o inglés; mover a la izquierda, tecla A.">
+  <img src="assets/header.webp" width="100%" alt="Settings Kit Free. Menú de ajustes para Godot 4: volumen general, 100 %; pantalla completa, no; idioma, español; mover a la izquierda, tecla A. / Settings menu for Godot 4, shown in Spanish: master volume, 100 %; fullscreen, off; language, Spanish; move left, key A.">
 </picture>
 </p>
 
 # Settings Kit Free · Godot 4 (GDScript)
 
-Godot 4.3+ · GDScript · español / English · 47 de 47 comprobaciones sin ventana / 47 of 47 headless checks · MIT
+Godot 4.3+ · GDScript · español / English · MIT
 
-> **SIN PROBAR con ventana / NOT TESTED with a window.** Solo probado en modo headless (47 de 47 comprobaciones, Godot 4.7.2, ver [`docs/PRUEBA_FUNCIONAL.md`](docs/PRUEBA_FUNCIONAL.md)). Sin cubrir: pantalla completa real, audio, clic+tecla en menú, Esc, teclado AZERTY. / Only headless-tested; real fullscreen, audio, menu clicks, Esc and AZERTY are unverified.
+> **SIN PROBAR con ventana / NOT TESTED with a window.** Solo probado en modo headless (47 de 47 comprobaciones, Godot 4.7.2; ver [`docs/PRUEBA_FUNCIONAL.md`](docs/PRUEBA_FUNCIONAL.md)). Sin cubrir: pantalla completa real, audio, clic+tecla en menú, Esc, teclado AZERTY. / Only headless-tested (47 of 47 checks, Godot 4.7.2); real fullscreen, audio, menu clicks, Esc and AZERTY are unverified.
 
 [Español](#español) · [English](#english)
 
@@ -50,3 +50,7 @@ Settings screen, key rebinding and Spanish/English strings for your Godot 4 game
 
 ### Extended version
 Nothing is for sale. If you miss something (gamepad, chords, more languages), open an issue.
+
+---
+
+Por / By Lio · [github.com/Lio2K](https://github.com/Lio2K)

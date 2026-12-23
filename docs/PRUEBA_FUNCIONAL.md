@@ -1,14 +1,17 @@
-# IDEA_04: prueba funcional en Godot 4.7.2 headless (9/12/2026)
+# Prueba funcional en Godot 4.7.2, sin ventana (9/12/2026)
 
-Script: [`prueba_funcional.gd`](prueba_funcional.gd) (extiende `SceneTree`; usa el autoload `Settings` real del módulo). No duplica la revisión estática ([REVISION_ESTATICA.md](REVISION_ESTATICA.md)): aquí solo se ejecuta.
-Re-ejecutada tras los cambios de la tarea #194 (ver REVISION_ESTATICA.md): fase 1 36 OK, fase 2 11 OK. El `settings.cfg` previo del usuario se respaldó y restauró.
+Script: [`prueba_funcional.gd`](prueba_funcional.gd) (extiende `SceneTree`; usa el autoload `Settings` real del módulo).
+Resultado: 47 de 47 comprobaciones, 36 en la fase 1 y 11 en la fase 2.
 
 ## Comandos
 ```
-cd biblioteca/ideas/IDEA_04/modulo
-godot --headless --path . -s ../prueba_funcional.gd                # fase 1: 36 comprobaciones OK, 0 FALLO, exit 0
-PHASE=2 godot --headless --path . -s ../prueba_funcional.gd        # fase 2 (proceso nuevo): 11 OK, exit 0
+# desde la raíz del repositorio
+godot --headless --path . --import                                 # solo la primera vez
+godot --headless --path . -s docs/prueba_funcional.gd              # fase 1: 36 comprobaciones OK, 0 FALLO, exit 0
+PHASE=2 godot --headless --path . -s docs/prueba_funcional.gd      # fase 2 (proceso nuevo): 11 OK, exit 0
 ```
+La prueba escribe y corrompe `user://settings.cfg`: si ya usas el proyecto, guarda antes una copia.
+
 Fase 1 escribe `user://settings.cfg` (vol 0.4, en, move_left=Q); fase 2, en otro proceso, lo relee y luego lo corrompe a propósito.
 
 ## Veredicto por función
@@ -30,7 +33,7 @@ Fase 1 escribe `user://settings.cfg` (vol 0.4, en, move_left=Q); fase 2, en otro
 
 Sin errores ni warnings de Godot en la salida final.
 
-## Fuera del alcance headless (siguen para el dueño, ver REVISION_ESTATICA.md)
+## Fuera del alcance headless (falta probarlo a mano)
 Pantalla completa real, volumen audible, clic en botón + pulsar tecla en el menú (la prueba usó `rebind()` directo, no `_input` del menú), Esc cancela, aspecto, teclado AZERTY. El aviso «SIN PROBAR» del README no se quita: falta la prueba humana con ventana.
 
 ## Nota de método
